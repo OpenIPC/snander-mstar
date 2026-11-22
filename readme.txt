@@ -1,3 +1,9 @@
+ARCHIVED. Use microsnander instead: https://github.com/OpenIPC/microsnander
+`microsnander -m sigmastar` reaches the flash of a SigmaStar board through the ISP of its SoC,
+with a CH341A or a CH347, on Linux.
+Guide: https://github.com/OpenIPC/wiki/blob/master/en/sigmastar-unbrick.md
+This repository and its releases (with the Windows build) stay here, read-only.
+
 SNANDer - Spi Nor/nAND programmER v.1.8.0 by McMCC
 
   Usage:
